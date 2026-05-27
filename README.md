@@ -23,13 +23,15 @@ O arquivo `netlify.toml` tambem inclui redirect de SPA para o React Router.
 
 ## GitHub
 
-Esta pasta ainda precisa ser conectada a um repositorio remoto antes do push:
+Repositorio remoto configurado:
 
 ```bash
-git init
-git add .
-git commit -m "Prepare LP INSS for Netlify"
-git branch -M main
-git remote add origin <url-do-repositorio>
-git push -u origin main
+origin https://github.com/mdnegocios/consignado-inss.git
+```
+
+Para publicar no GitHub, revise o status e faca o push:
+
+```bash
+git status
+git push origin main
 ```
